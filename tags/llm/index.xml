@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>LLM on ExampleSite</title>
+    <link>https://jucaizhai.github.io/tags/llm/</link>
+    <description>Recent content in LLM on ExampleSite</description>
+    <image>
+      <title>ExampleSite</title>
+      <url>https://jucaizhai.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://jucaizhai.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 12 Nov 2025 10:00:00 +0800</lastBuildDate>
+    <atom:link href="https://jucaizhai.github.io/tags/llm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Design of Evaluation Benchmarks for Domain-Specific Large Language Models and AI Agents</title>
+      <link>https://jucaizhai.github.io/posts/evaluation_method/</link>
+      <pubDate>Wed, 12 Nov 2025 10:00:00 +0800</pubDate>
+      <guid>https://jucaizhai.github.io/posts/evaluation_method/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;English Version / Abstract&lt;/strong&gt;&lt;br&gt;
+This post summarizes a systematic methodology for designing evaluation benchmarks for large language models (LLMs) and AI agents, developed during my work at ZTE.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;中文版 / 中文摘要&lt;/strong&gt;&lt;br&gt;
+本文总结了我在中兴通讯（ZTE）主导大语言模型与智能体评测系统建设过程中，形成的一套系统性评测集设计思路，涵盖三个部分：1、评测题设计，2、评测集设计，3、评测指标设计。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;1-what-makes-a-good-evaluation-question--principles-for-designing-individual-items&#34;&gt;1. What Makes a Good Evaluation Question? — Principles for Designing Individual Items&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;h2 id=&#34;一什么是好的评测题-单个题目的设计原则&#34;&gt;一、什么是好的评测题？—— 单个题目的设计原则&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;An evaluation question is the atomic unit of any benchmark—the smallest carrier through which a model’s capability is measured. Its quality directly affects the credibility and validity of evaluation results.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

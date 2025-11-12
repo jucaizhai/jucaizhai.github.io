@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ExampleSite</title>
+    <link>https://jucaizhai.github.io/</link>
+    <description>Recent content on ExampleSite</description>
+    <image>
+      <title>ExampleSite</title>
+      <url>https://jucaizhai.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://jucaizhai.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 12 Nov 2025 10:00:00 +0800</lastBuildDate>
+    <atom:link href="https://jucaizhai.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Design of Evaluation Benchmarks for Domain-Specific Large Language Models and AI Agents</title>
+      <link>https://jucaizhai.github.io/posts/evaluation_method/</link>
+      <pubDate>Wed, 12 Nov 2025 10:00:00 +0800</pubDate>
+      <guid>https://jucaizhai.github.io/posts/evaluation_method/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;English Version / Abstract&lt;/strong&gt;&lt;br&gt;
+This post summarizes a systematic methodology for designing evaluation benchmarks for large language models (LLMs) and AI agents, developed during my work at ZTE.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;中文版 / 中文摘要&lt;/strong&gt;&lt;br&gt;
+本文总结了我在中兴通讯（ZTE）主导大语言模型与智能体评测系统建设过程中，形成的一套系统性评测集设计思路，涵盖三个部分：1、评测题设计，2、评测集设计，3、评测指标设计。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;1-what-makes-a-good-evaluation-question--principles-for-designing-individual-items&#34;&gt;1. What Makes a Good Evaluation Question? — Principles for Designing Individual Items&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;h2 id=&#34;一什么是好的评测题-单个题目的设计原则&#34;&gt;一、什么是好的评测题？—— 单个题目的设计原则&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;An evaluation question is the atomic unit of any benchmark—the smallest carrier through which a model’s capability is measured. Its quality directly affects the credibility and validity of evaluation results.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hello world!</title>
+      <link>https://jucaizhai.github.io/posts/jucaistest2/</link>
+      <pubDate>Tue, 11 Nov 2025 11:30:03 +0000</pubDate>
+      <guid>https://jucaizhai.github.io/posts/jucaistest2/</guid>
+      <description>Hi, I am Here, I will share my experience about work and research.</description>
+    </item>
+    <item>
+      <title>About Me</title>
+      <link>https://jucaizhai.github.io/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jucaizhai.github.io/about/</guid>
+      <description>&lt;div style=&#34;float: right; margin-left: 20px; max-width: 200px;&#34;&gt;
+  &lt;img src=&#34;https://jucaizhai.github.io/images/jucai3.png&#34; alt=&#34;Jucai Zhai&#34; style=&#34;max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);&#34;&gt;
+&lt;/div&gt;
+&lt;h1 id=&#34;hi-im-jucai-zhai&#34;&gt;Hi, I&amp;rsquo;m Jucai Zhai&lt;/h1&gt;
+&lt;p&gt;Now I&amp;rsquo;m a Ph.D. student at Imperial College London, working on AI for PDEs. Previously, I was an AI Algorithm Engineer at ZTE(Zhongxing Telecommunication Equipment) and an AIGC Intern at SenseTime/Shanghai AI Lab.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-education&#34;&gt;🎓 Education&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ph.D. in Earth Science and Engineering (AI for Science)&lt;/strong&gt;&lt;br&gt;
+Imperial College London (2025- )&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;M.S. in Microelectronics &amp;amp; Solid-State Electronics (Artificial Intelligent and Computer Vision)&lt;/strong&gt;&lt;br&gt;
+Peking University (2021–2024)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B.S. in Electronic Information Science and Technology&lt;/strong&gt;&lt;br&gt;
+Central South University (2017–2021)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-experience&#34;&gt;💼 Experience&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;AI Algorithm Engineer&lt;/strong&gt;, ZTE (Jul 2024 – Oct 2025)&lt;br&gt;
+I was primarily engaged in the research and development of &lt;strong&gt;large language models (LLMs)&lt;/strong&gt;, with a focus on &lt;strong&gt;code LLMs&lt;/strong&gt; and &lt;strong&gt;telecommunication-specific LLMs&lt;/strong&gt;. My core responsibilities included &lt;strong&gt;training data processing&lt;/strong&gt; and &lt;strong&gt;the design of evaluation systems&lt;/strong&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
